@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-11-28T04:05:07.000Z",
+  "updated_at": "2026-11-29T04:03:08.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -38,6 +38,50 @@
     "Salamanca CF UDS": 490334
   },
   "games": [
+    {
+      "id": "manual-20261128-real-madrid-deportivo-alaves",
+      "home": "Real Madrid",
+      "away": "Deportivo Alavés",
+      "dateISO": "2026-11-28T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+      "stage": "מחזור 14"
+    },
+    {
+      "id": "manual-20261128-elche-atletico-madrid",
+      "home": "Elche",
+      "away": "Atlético Madrid",
+      "dateISO": "2026-11-28T17:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10268.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+      "stage": "מחזור 14"
+    },
+    {
+      "id": "manual-20261128-malaga-athletic-club",
+      "home": "Málaga",
+      "away": "Athletic Club",
+      "dateISO": "2026-11-28T15:15:00.000Z",
+      "homeScore": 3,
+      "awayScore": 4,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9864.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8315.png",
+      "stage": "מחזור 14"
+    },
+    {
+      "id": "manual-20261128-real-betis-rayo-vallecano",
+      "home": "Real Betis",
+      "away": "Rayo Vallecano",
+      "dateISO": "2026-11-28T13:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8603.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8370.png",
+      "stage": "מחזור 14"
+    },
     {
       "id": "manual-20261127-levante-racing-santander",
       "home": "Levante",
