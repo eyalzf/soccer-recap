@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-11-27T04:07:53.000Z",
+  "updated_at": "2026-11-29T04:03:08.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -67,9 +67,59 @@
     "FC Thun": 10191,
     "Olympiacos": 8638,
     "Omonia Nicosia": 8044,
-    "Torreense": 212820
+    "Torreense": 212820,
+    "Hamburger SV": 9790,
+    "FC Lorient": 8689
   },
   "games": [
+    {
+      "id": "team-20261128-inter-genoa",
+      "home": "Inter",
+      "away": "Genoa",
+      "dateISO": "2026-11-28T19:45:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10233.png",
+      "stage": "מחזור 13",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261128-paris-saint-germain-fc-lorient",
+      "home": "Paris Saint-Germain",
+      "away": "FC Lorient",
+      "dateISO": "2026-11-28T19:45:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8689.png",
+      "stage": "מחזור 12",
+      "competition": "ligue-1"
+    },
+    {
+      "id": "team-20261128-hamburger-sv-bayern-munchen",
+      "home": "Hamburger SV",
+      "away": "Bayern München",
+      "dateISO": "2026-11-28T14:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9790.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
+      "stage": "מחזור 11",
+      "competition": "bundesliga"
+    },
+    {
+      "id": "team-20261128-columbus-crew-inter-miami-cf",
+      "home": "Columbus Crew",
+      "away": "Inter Miami CF",
+      "dateISO": "2026-11-28T01:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/6001.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/960720.png",
+      "stage": "סיבוב ראשון",
+      "competition": "mls"
+    },
     {
       "id": "team-20261126-juventus-omonia-nicosia",
       "home": "Juventus",
