@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-11-28T04:05:07.000Z",
+  "updated_at": "2026-11-29T04:03:08.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -31,6 +31,39 @@
     "Fleetwood Town": 45723
   },
   "games": [
+    {
+      "id": "manual-20261128-ipswich-town-aston-villa",
+      "home": "Ipswich Town",
+      "away": "Aston Villa",
+      "dateISO": "2026-11-28T17:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+      "stage": "מחזור 12"
+    },
+    {
+      "id": "manual-20261128-leeds-united-coventry-city",
+      "home": "Leeds United",
+      "away": "Coventry City",
+      "dateISO": "2026-11-28T15:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+      "stage": "מחזור 12"
+    },
+    {
+      "id": "manual-20261128-manchester-united-brentford",
+      "home": "Manchester United",
+      "away": "Brentford",
+      "dateISO": "2026-11-28T15:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 4,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
+      "stage": "מחזור 12"
+    },
     {
       "id": "manual-20261127-nottingham-forest-chelsea",
       "home": "Nottingham Forest",
