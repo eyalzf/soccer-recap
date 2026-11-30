@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-11-29T04:03:08.000Z",
+  "updated_at": "2026-11-30T04:12:17.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -69,9 +69,86 @@
     "Omonia Nicosia": 8044,
     "Torreense": 212820,
     "Hamburger SV": 9790,
-    "FC Lorient": 8689
+    "FC Lorient": 8689,
+    "Feyenoord": 10235,
+    "Bayer Leverkusen": 8178,
+    "FC Porto": 9773,
+    "Monza": 6504,
+    "Como": 10171
   },
   "games": [
+    {
+      "id": "team-20261129-fc-porto-sporting-cp",
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "dateISO": "2026-11-29T20:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9773.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
+      "stage": "מחזור 12",
+      "competition": "primeira-liga"
+    },
+    {
+      "id": "team-20261129-como-juventus",
+      "home": "Como",
+      "away": "Juventus",
+      "dateISO": "2026-11-29T19:45:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+      "stage": "מחזור 13",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261129-borussia-dortmund-bayer-leverkusen",
+      "home": "Borussia Dortmund",
+      "away": "Bayer Leverkusen",
+      "dateISO": "2026-11-29T18:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8178.png",
+      "stage": "מחזור 11",
+      "competition": "bundesliga"
+    },
+    {
+      "id": "team-20261129-roma-monza",
+      "home": "Roma",
+      "away": "Monza",
+      "dateISO": "2026-11-29T17:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/6504.png",
+      "stage": "מחזור 13",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261129-heart-of-midlothian-celtic",
+      "home": "Heart of Midlothian",
+      "away": "Celtic",
+      "dateISO": "2026-11-29T15:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9860.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
+      "stage": "מחזור 15",
+      "competition": "scottish-premiership"
+    },
+    {
+      "id": "team-20261129-feyenoord-ajax",
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "dateISO": "2026-11-29T13:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10235.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
+      "stage": "מחזור 14",
+      "competition": "eredivisie"
+    },
     {
       "id": "team-20261128-inter-genoa",
       "home": "Inter",
@@ -320,7 +397,7 @@
       "homeScore": 2,
       "awayScore": 0,
       "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
-      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
       "stage": "מחזור 11",
       "competition": "serie-a"
     },
@@ -883,7 +960,7 @@
       "dateISO": "2026-10-11T10:30:00.000Z",
       "homeScore": 0,
       "awayScore": 0,
-      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png",
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
       "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
       "stage": "מחזור 6",
       "competition": "serie-a"
