@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-11-30T04:12:17.000Z",
+  "updated_at": "2026-12-02T04:10:52.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -31,6 +31,17 @@
     "Fleetwood Town": 45723
   },
   "games": [
+    {
+      "id": "manual-20261201-coventry-city-ipswich-town",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "dateISO": "2026-12-01T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
+      "stage": "מחזור 13"
+    },
     {
       "id": "manual-20261129-arsenal-manchester-city",
       "home": "Arsenal",
