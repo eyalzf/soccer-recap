@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-01T03:59:18.000Z",
+  "updated_at": "2026-12-02T04:10:52.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -17,6 +17,50 @@
     "Hapoel Beer Sheva": 9754
   },
   "games": [
+    {
+      "id": "manual-20261201-hapoel-ironi-kiryat-shmona-maccabi-tel-aviv",
+      "home": "Hapoel Ironi Kiryat Shmona",
+      "away": "Maccabi Tel Aviv",
+      "dateISO": "2026-12-01T18:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/2095.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7855.png",
+      "stage": "מחזור 12"
+    },
+    {
+      "id": "manual-20261201-hapoel-jerusalem-fc-hapoel-haifa",
+      "home": "Hapoel Jerusalem FC",
+      "away": "Hapoel Haifa",
+      "dateISO": "2026-12-01T17:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8301.png",
+      "stage": "מחזור 12"
+    },
+    {
+      "id": "manual-20261201-maccabi-petah-tikva-hapoel-petah-tikva",
+      "home": "Maccabi Petah Tikva",
+      "away": "Hapoel Petah Tikva",
+      "dateISO": "2026-12-01T17:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9755.png",
+      "stage": "מחזור 12"
+    },
+    {
+      "id": "manual-20261201-ironi-tiberias-hapoel-ramat-gan",
+      "home": "Ironi Tiberias",
+      "away": "Hapoel Ramat Gan",
+      "dateISO": "2026-12-01T17:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/89753.png",
+      "stage": "מחזור 12"
+    },
     {
       "id": "manual-20261130-maccabi-netanya-hapoel-beer-sheva",
       "home": "Maccabi Netanya",
