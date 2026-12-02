@@ -215,7 +215,81 @@
       "heAliases": [
         "ת'ון"
       ]
+    },
+    {
+      "en": "CE Europa",
+      "enAliases": [
+        "Europa",
+        "Club Esportiu Europa"
+      ],
+      "he": "אירופה",
+      "heAliases": []
+    },
+    {
+      "en": "Antequera CF",
+      "enAliases": [
+        "Antequera",
+        "Antequera Club de Fútbol"
+      ],
+      "he": "אנטקרה",
+      "heAliases": []
+    },
+    {
+      "en": "SD Huesca",
+      "enAliases": [
+        "Huesca",
+        "Sociedad Deportiva Huesca"
+      ],
+      "he": "הואסקה",
+      "heAliases": []
+    },
+    {
+      "en": "CD Extremadura",
+      "enAliases": [
+        "Extremadura",
+        "Extremadura 1924",
+        "CD Extremadura 1924"
+      ],
+      "he": "אקסטרמדורה",
+      "heAliases": []
+    },
+    {
+      "en": "FC Cartagena",
+      "enAliases": [
+        "Cartagena",
+        "Fútbol Club Cartagena"
+      ],
+      "he": "קרטחנה",
+      "heAliases": []
+    },
+    {
+      "en": "Gimnástica Torrelavega",
+      "enAliases": [
+        "Gimnástica de Torrelavega",
+        "RS Gimnastica de Torrelavega",
+        "Torrelavega"
+      ],
+      "he": "חימנסטיקה טורלבגה",
+      "heAliases": []
+    },
+    {
+      "en": "CD Numancia",
+      "enAliases": [
+        "Numancia",
+        "CD Numancia de Soria"
+      ],
+      "he": "נומנסיה",
+      "heAliases": []
+    },
+    {
+      "en": "Hertha Berlin",
+      "enAliases": [
+        "Hertha BSC",
+        "Hertha"
+      ],
+      "he": "הרטה ברלין",
+      "heAliases": []
     }
   ],
-  "updated_at": "2026-11-27T04:07:53.000Z"
+  "updated_at": "2026-12-02T04:10:52.000Z"
 }
