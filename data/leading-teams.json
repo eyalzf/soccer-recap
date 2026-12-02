@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-01T03:59:18.000Z",
+  "updated_at": "2026-12-02T04:10:52.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -74,9 +74,34 @@
     "Bayer Leverkusen": 8178,
     "FC Porto": 9773,
     "Monza": 6504,
-    "Como": 10171
+    "Como": 10171,
+    "Hertha Berlin": 8177
   },
   "games": [
+    {
+      "id": "team-20261201-inter-genoa",
+      "home": "Inter",
+      "away": "Genoa",
+      "dateISO": "2026-12-01T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10233.png",
+      "stage": "שמינית גמר",
+      "competition": "coppa-italia"
+    },
+    {
+      "id": "team-20261201-bayern-munchen-hertha-berlin",
+      "home": "Bayern München",
+      "away": "Hertha Berlin",
+      "dateISO": "2026-12-01T19:45:00.000Z",
+      "homeScore": 6,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8177.png",
+      "stage": "שמינית גמר",
+      "competition": "dfb-pokal"
+    },
     {
       "id": "team-20261130-cagliari-ac-milan",
       "home": "Cagliari",
