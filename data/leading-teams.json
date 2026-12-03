@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-02T04:10:52.000Z",
+  "updated_at": "2026-12-03T04:09:21.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -75,9 +75,34 @@
     "FC Porto": 9773,
     "Monza": 6504,
     "Como": 10171,
-    "Hertha Berlin": 8177
+    "Hertha Berlin": 8177,
+    "Dundee": 8284
   },
   "games": [
+    {
+      "id": "team-20261202-eintracht-frankfurt-borussia-dortmund",
+      "home": "Eintracht Frankfurt",
+      "away": "Borussia Dortmund",
+      "dateISO": "2026-12-02T19:45:00.000Z",
+      "homeScore": 5,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9810.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
+      "stage": "שמינית גמר",
+      "competition": "dfb-pokal"
+    },
+    {
+      "id": "team-20261202-dundee-celtic",
+      "home": "Dundee",
+      "away": "Celtic",
+      "dateISO": "2026-12-02T19:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8284.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
+      "stage": "מחזור 16",
+      "competition": "scottish-premiership"
+    },
     {
       "id": "team-20261201-inter-genoa",
       "home": "Inter",
