@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-02T04:10:52.000Z",
+  "updated_at": "2026-12-03T04:09:21.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -17,6 +17,17 @@
     "Hapoel Beer Sheva": 9754
   },
   "games": [
+    {
+      "id": "manual-20261202-maccabi-haifa-beitar-jerusalem",
+      "home": "Maccabi Haifa",
+      "away": "Beitar Jerusalem",
+      "dateISO": "2026-12-02T18:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10185.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
+      "stage": "מחזור 12"
+    },
     {
       "id": "manual-20261201-hapoel-ironi-kiryat-shmona-maccabi-tel-aviv",
       "home": "Hapoel Ironi Kiryat Shmona",
