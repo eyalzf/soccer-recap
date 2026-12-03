@@ -289,7 +289,23 @@
       ],
       "he": "הרטה ברלין",
       "heAliases": []
+    },
+    {
+      "en": "Club Portugalete",
+      "enAliases": [
+        "Portugalete"
+      ],
+      "he": "פורטוגלטה",
+      "heAliases": []
+    },
+    {
+      "en": "Arosa SC",
+      "enAliases": [
+        "Arosa"
+      ],
+      "he": "ארוסה",
+      "heAliases": []
     }
   ],
-  "updated_at": "2026-12-02T04:10:52.000Z"
+  "updated_at": "2026-12-03T04:09:21.000Z"
 }
