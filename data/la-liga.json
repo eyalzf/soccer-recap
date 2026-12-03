@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-02T04:10:52.000Z",
+  "updated_at": "2026-12-03T04:09:21.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -41,9 +41,69 @@
     "SD Huesca": 96925,
     "CD Extremadura": 1686598,
     "FC Cartagena": 8554,
-    "CD Numancia": 8388
+    "CD Numancia": 8388,
+    "Club Portugalete": 4701,
+    "Arosa SC": 474525
   },
   "games": [
+    {
+      "id": "manual-20261202-barcelona-atletico-madrid",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "dateISO": "2026-12-02T20:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+      "stage": "מחזור 23"
+    },
+    {
+      "id": "cup-20261202-sestao-river-villarreal",
+      "home": "Sestao River",
+      "away": "Villarreal",
+      "dateISO": "2026-12-02T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8228.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10205.png",
+      "stage": "סיבוב שני",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261202-arosa-sc-celta-vigo",
+      "home": "Arosa SC",
+      "away": "Celta Vigo",
+      "dateISO": "2026-12-02T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/474525.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9910.png",
+      "stage": "סיבוב שני",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "manual-20261202-real-sociedad-real-madrid",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "dateISO": "2026-12-02T18:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 4,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+      "stage": "מחזור 23"
+    },
+    {
+      "id": "cup-20261202-club-portugalete-deportivo-a-coruna",
+      "home": "Club Portugalete",
+      "away": "Deportivo A Coruña",
+      "dateISO": "2026-12-02T18:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/4701.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9783.png",
+      "stage": "סיבוב שני",
+      "cup": "copa-del-rey"
+    },
     {
       "id": "cup-20261201-cd-extremadura-real-betis",
       "home": "CD Extremadura",
