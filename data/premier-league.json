@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-12-02T04:10:52.000Z",
+  "updated_at": "2026-12-03T04:09:21.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -31,6 +31,94 @@
     "Fleetwood Town": 45723
   },
   "games": [
+    {
+      "id": "manual-20261202-aston-villa-everton",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "dateISO": "2026-12-02T20:15:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261202-afc-bournemouth-brighton-hove-albion",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "dateISO": "2026-12-02T20:15:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261202-brentford-arsenal",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "dateISO": "2026-12-02T20:15:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261202-newcastle-united-manchester-united",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "dateISO": "2026-12-02T20:15:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10261.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261202-chelsea-crystal-palace",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "dateISO": "2026-12-02T19:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8455.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261202-hull-city-nottingham-forest",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "dateISO": "2026-12-02T19:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10203.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261202-liverpool-sunderland",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "dateISO": "2026-12-02T19:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8650.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261202-manchester-city-leeds-united",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "dateISO": "2026-12-02T19:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
+      "stage": "מחזור 13"
+    },
     {
       "id": "manual-20261201-coventry-city-ipswich-town",
       "home": "Coventry City",
