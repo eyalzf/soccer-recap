@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-03T04:09:21.000Z",
+  "updated_at": "2026-12-04T04:06:34.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -17,6 +17,28 @@
     "Hapoel Beer Sheva": 9754
   },
   "games": [
+    {
+      "id": "manual-20261203-hapoel-tel-aviv-maccabi-netanya",
+      "home": "Hapoel Tel Aviv",
+      "away": "Maccabi Netanya",
+      "dateISO": "2026-12-03T18:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10181.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/1832.png",
+      "stage": "מחזור 12"
+    },
+    {
+      "id": "manual-20261203-hapoel-beer-sheva-bnei-sakhnin",
+      "home": "Hapoel Beer Sheva",
+      "away": "Bnei Sakhnin",
+      "dateISO": "2026-12-03T17:45:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9754.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8718.png",
+      "stage": "מחזור 12"
+    },
     {
       "id": "manual-20261202-maccabi-haifa-beitar-jerusalem",
       "home": "Maccabi Haifa",
