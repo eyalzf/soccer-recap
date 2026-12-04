@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-03T04:09:21.000Z",
+  "updated_at": "2026-12-04T04:06:34.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -79,6 +79,18 @@
     "Dundee": 8284
   },
   "games": [
+    {
+      "id": "team-20261203-juventus-sassuolo",
+      "home": "Juventus",
+      "away": "Sassuolo",
+      "dateISO": "2026-12-03T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
+      "stage": "שמינית גמר",
+      "competition": "coppa-italia"
+    },
     {
       "id": "team-20261202-eintracht-frankfurt-borussia-dortmund",
       "home": "Eintracht Frankfurt",
