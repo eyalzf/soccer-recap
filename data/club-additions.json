@@ -305,7 +305,59 @@
       ],
       "he": "ארוסה",
       "heAliases": []
+    },
+    {
+      "en": "Real Ávila CF",
+      "enAliases": [
+        "Real Ávila",
+        "Real Avila CF",
+        "Real Avila"
+      ],
+      "he": "ריאל אבילה",
+      "heAliases": [
+        "אבילה"
+      ]
+    },
+    {
+      "en": "CD Atlético Paso",
+      "enAliases": [
+        "Atlético Paso",
+        "Atletico Paso",
+        "CD Atletico Paso"
+      ],
+      "he": "אתלטיקו פאסו",
+      "heAliases": [
+        "פאסו"
+      ]
+    },
+    {
+      "en": "Real Jaén CF",
+      "enAliases": [
+        "Real Jaén",
+        "Real Jaen CF",
+        "Real Jaen"
+      ],
+      "he": "ריאל חאאן",
+      "heAliases": [
+        "חאאן"
+      ]
+    },
+    {
+      "en": "SD Amorebieta",
+      "enAliases": [
+        "Amorebieta"
+      ],
+      "he": "אמורבייטה",
+      "heAliases": []
+    },
+    {
+      "en": "CD Coria",
+      "enAliases": [
+        "Coria"
+      ],
+      "he": "קוריה",
+      "heAliases": []
     }
   ],
-  "updated_at": "2026-12-03T04:09:21.000Z"
+  "updated_at": "2026-12-04T04:06:34.000Z"
 }
