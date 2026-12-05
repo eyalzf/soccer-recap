@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-04T04:06:34.000Z",
+  "updated_at": "2026-12-05T04:13:00.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -76,9 +76,61 @@
     "Monza": 6504,
     "Como": 10171,
     "Hertha Berlin": 8177,
-    "Dundee": 8284
+    "Dundee": 8284,
+    "SC Paderborn 07": 8460,
+    "Toulouse": 9941,
+    "Marítimo": 10212,
+    "FC Den Bosch": 9835
   },
   "games": [
+    {
+      "id": "team-20261204-sporting-cp-maritimo",
+      "home": "Sporting CP",
+      "away": "Marítimo",
+      "dateISO": "2026-12-04T20:15:00.000Z",
+      "homeScore": 3,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10212.png",
+      "stage": "מחזור 13",
+      "competition": "primeira-liga"
+    },
+    {
+      "id": "team-20261204-bologna-roma",
+      "home": "Bologna",
+      "away": "Roma",
+      "dateISO": "2026-12-04T19:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
+      "stage": "מחזור 14",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261204-toulouse-paris-saint-germain",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "dateISO": "2026-12-04T19:45:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9941.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
+      "stage": "מחזור 13",
+      "competition": "ligue-1"
+    },
+    {
+      "id": "team-20261204-bayern-munchen-sc-paderborn-07",
+      "home": "Bayern München",
+      "away": "SC Paderborn 07",
+      "dateISO": "2026-12-04T19:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8460.png",
+      "stage": "מחזור 12",
+      "competition": "bundesliga"
+    },
     {
       "id": "team-20261203-juventus-sassuolo",
       "home": "Juventus",
@@ -90,6 +142,18 @@
       "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
       "stage": "שמינית גמר",
       "competition": "coppa-italia"
+    },
+    {
+      "id": "team-20261203-ajax-fc-den-bosch",
+      "home": "Ajax",
+      "away": "FC Den Bosch",
+      "dateISO": "2026-12-03T20:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9835.png",
+      "stage": "סיבוב שני",
+      "competition": "knvb-cup"
     },
     {
       "id": "team-20261202-eintracht-frankfurt-borussia-dortmund",
