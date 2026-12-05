@@ -357,7 +357,15 @@
       ],
       "he": "קוריה",
       "heAliases": []
+    },
+    {
+      "en": "FC Den Bosch",
+      "enAliases": [
+        "Den Bosch"
+      ],
+      "he": "דן בוש",
+      "heAliases": []
     }
   ],
-  "updated_at": "2026-12-04T04:06:34.000Z"
+  "updated_at": "2026-12-05T04:13:00.000Z"
 }
