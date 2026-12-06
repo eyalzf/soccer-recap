@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-05T04:13:00.000Z",
+  "updated_at": "2026-12-06T04:04:09.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -80,9 +80,34 @@
     "SC Paderborn 07": 8460,
     "Toulouse": 9941,
     "Marítimo": 10212,
-    "FC Den Bosch": 9835
+    "FC Den Bosch": 9835,
+    "St Johnstone": 8467
   },
   "games": [
+    {
+      "id": "team-20261205-frosinone-inter",
+      "home": "Frosinone",
+      "away": "Inter",
+      "dateISO": "2026-12-05T17:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 4,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9891.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
+      "stage": "מחזור 14",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261205-celtic-st-johnstone",
+      "home": "Celtic",
+      "away": "St Johnstone",
+      "dateISO": "2026-12-05T15:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8467.png",
+      "stage": "מחזור 17",
+      "competition": "scottish-premiership"
+    },
     {
       "id": "team-20261204-sporting-cp-maritimo",
       "home": "Sporting CP",
