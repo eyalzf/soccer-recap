@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-04T04:06:34.000Z",
+  "updated_at": "2026-12-06T04:04:09.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -17,6 +17,50 @@
     "Hapoel Beer Sheva": 9754
   },
   "games": [
+    {
+      "id": "manual-20261205-hapoel-haifa-maccabi-haifa",
+      "home": "Hapoel Haifa",
+      "away": "Maccabi Haifa",
+      "dateISO": "2026-12-05T17:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8301.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10185.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261205-hapoel-ramat-gan-hapoel-jerusalem-fc",
+      "home": "Hapoel Ramat Gan",
+      "away": "Hapoel Jerusalem FC",
+      "dateISO": "2026-12-05T16:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/89753.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261205-hapoel-petah-tikva-hapoel-ironi-kiryat-shmona",
+      "home": "Hapoel Petah Tikva",
+      "away": "Hapoel Ironi Kiryat Shmona",
+      "dateISO": "2026-12-05T15:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9755.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/2095.png",
+      "stage": "מחזור 13"
+    },
+    {
+      "id": "manual-20261205-maccabi-tel-aviv-ironi-tiberias",
+      "home": "Maccabi Tel Aviv",
+      "away": "Ironi Tiberias",
+      "dateISO": "2026-12-05T13:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7855.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
+      "stage": "מחזור 13"
+    },
     {
       "id": "manual-20261203-hapoel-tel-aviv-maccabi-netanya",
       "home": "Hapoel Tel Aviv",
