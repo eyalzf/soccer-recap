@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-05T04:13:00.000Z",
+  "updated_at": "2026-12-06T04:04:09.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -51,6 +51,50 @@
     "CD Coria": 189807
   },
   "games": [
+    {
+      "id": "manual-20261205-barcelona-celta-vigo",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "dateISO": "2026-12-05T20:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9910.png",
+      "stage": "מחזור 15"
+    },
+    {
+      "id": "manual-20261205-villarreal-real-sociedad",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "dateISO": "2026-12-05T17:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10205.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
+      "stage": "מחזור 15"
+    },
+    {
+      "id": "manual-20261205-rayo-vallecano-levante",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "dateISO": "2026-12-05T15:15:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8370.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8581.png",
+      "stage": "מחזור 15"
+    },
+    {
+      "id": "manual-20261205-racing-santander-deportivo-a-coruna",
+      "home": "Racing Santander",
+      "away": "Deportivo A Coruña",
+      "dateISO": "2026-12-05T13:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8696.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9783.png",
+      "stage": "מחזור 15"
+    },
     {
       "id": "manual-20261204-deportivo-alaves-espanyol",
       "home": "Deportivo Alavés",
