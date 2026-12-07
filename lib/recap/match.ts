@@ -434,8 +434,10 @@ export function filterCandidate(
   // Any video published before the game's UTC calendar day is a
   // previous fixture's video: rejected here, before the teams check,
   // so no exception can rescue it. Undated videos fail open
-  // (YouTube uploads always carry a publish date).
-  if (c.publishedAt) {
+  // (YouTube uploads always carry a publish date). Fixture-mapped
+  // candidates skip this (2026-12-07): the matchId proves the video
+  // belongs to this match, so a wrong publishedAt is source noise.
+  if (!c.fixtureMapped && c.publishedAt) {
     const dayStart = Date.parse(game.dateISO.slice(0, 10) + 'T00:00:00.000Z');
     const pub = Date.parse(c.publishedAt);
     if (!Number.isNaN(dayStart) && !Number.isNaN(pub) && pub < dayStart) {
@@ -449,9 +451,14 @@ export function filterCandidate(
   // Juventus names only Fiorentina ('יובה' is not a registry alias)
   // and carries no scoreline, so the teams check below vetoed a video
   // the fixture matcher had already proven correct. Title-based
-  // identity checks (teams here, score veto (a) below) do not apply;
-  // every other guard (deny-list, format, duration, date, competition,
-  // excluded terms, proximity) still does. Title-matched sources
+  // identity checks (teams here, excluded terms, competition and
+  // date below, score veto (a) below) do not apply — the mapping is
+  // explicit and absolute, so a headline name-dropping another
+  // competition or a wrong publishedAt is source noise, not a wrong
+  // video (2026-12-07: competition and date were revoked for
+  // fixture-mapped on the same reasoning as the excluded-terms
+  // exemption). Every other guard (deny-list, format, duration,
+  // embeddable, region, language) still does. Title-matched sources
   // (Sport5, YouTube) are unaffected: they never set fixtureMapped.
   if (!c.fixtureMapped && (!homeMentioned || !awayMentioned)) {
     // Any-score matching (2026-11-04): a comeback headline's FIRST
@@ -488,13 +495,19 @@ export function filterCandidate(
     if (!singleTeamPreferred) return { keep: false, reason: 'teams' };
   }
 
-  const contra = competitionContradiction(c.title, game);
+  const contra = c.fixtureMapped ? null : competitionContradiction(c.title, game);
   if (contra) return { keep: false, reason: 'competition' };
 
-  const excl = excludedCategory(c.title, game.league);
+  // Excluded terms are a title-based identity check too, so they do
+  // not apply to fixture-mapped candidates: ONE's real 'הגדול
+  // בהיסטוריה! 6:5 לבטיס על אתלטיקו!!!' for Atlético 5-6 Betis
+  // (2026-12-06) carries 'היסטוריה' as hyperbole about this game
+  // ('the greatest in history'), which the substring check reads as
+  // a history compilation. Title-matched sources still get the check.
+  const excl = c.fixtureMapped ? null : excludedCategory(c.title, game.league);
   if (excl) return { keep: false, reason: 'excluded' };
 
-  if (prox === 'bad') return { keep: false, reason: 'date' };
+  if (!c.fixtureMapped && prox === 'bad') return { keep: false, reason: 'date' };
 
   const hs = game.homeScore;
   const as = game.awayScore;
