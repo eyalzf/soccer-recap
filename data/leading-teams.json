@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-06T04:04:09.000Z",
+  "updated_at": "2026-12-07T04:02:53.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -81,9 +81,59 @@
     "Toulouse": 9941,
     "Marítimo": 10212,
     "FC Den Bosch": 9835,
-    "St Johnstone": 8467
+    "St Johnstone": 8467,
+    "Schalke 04": 10189,
+    "FC Utrecht": 9908
   },
   "games": [
+    {
+      "id": "team-20261206-ac-milan-parma",
+      "home": "AC Milan",
+      "away": "Parma",
+      "dateISO": "2026-12-06T19:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
+      "stage": "מחזור 14",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261206-juventus-udinese",
+      "home": "Juventus",
+      "away": "Udinese",
+      "dateISO": "2026-12-06T17:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8600.png",
+      "stage": "מחזור 14",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261206-schalke-04-borussia-dortmund",
+      "home": "Schalke 04",
+      "away": "Borussia Dortmund",
+      "dateISO": "2026-12-06T14:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10189.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
+      "stage": "מחזור 12",
+      "competition": "bundesliga"
+    },
+    {
+      "id": "team-20261206-ajax-fc-utrecht",
+      "home": "Ajax",
+      "away": "FC Utrecht",
+      "dateISO": "2026-12-06T13:30:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9908.png",
+      "stage": "מחזור 15",
+      "competition": "eredivisie"
+    },
     {
       "id": "team-20261205-frosinone-inter",
       "home": "Frosinone",
