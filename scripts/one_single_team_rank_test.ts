@@ -302,6 +302,77 @@ eq('fixture-mapped ONE too-long still rejected', filterCandidate(fioTooLong, fio
   reason: 'too-long',
 });
 
+// Fixture-mapped excluded-terms exemption (2026-12-07): ONE's real
+// 'הגדול בהיסטוריה! 6:5 לבטיס על אתלטיקו!!!' for Atlético 5-6 Betis
+// carries 'היסטוריה' as hyperbole about this game, which the
+// substring check reads as a history compilation — the fixture-mapped
+// candidate was vetoed at ingest even though the ONE matcher had
+// proven it (matchId 483444). The exemption is scoped to
+// fixtureMapped: the same headline title-matched is still rejected.
+const atletiGame: GameInput = {
+  home: 'Atlético Madrid',
+  away: 'Real Betis',
+  dateISO: '2026-12-06T20:00:00.000Z',
+  league: 'la-liga',
+  homeScore: 5,
+  awayScore: 6,
+};
+const atletiOne: RawCandidate = {
+  id: 'one:483444',
+  title: 'הגדול בהיסטוריה! 6:5 לבטיס על אתלטיקו!!!',
+  url: 'https://www.one.co.il/match/483444',
+  source: 'one',
+  external: true,
+  fixtureMapped: true,
+  channelName: 'ONE',
+  lang: 'he',
+  publishedAt: '2026-12-06T22:30:00.000Z',
+  durationSec: 280,
+};
+eq('fixture-mapped ONE history-hyperbole headline kept', filterCandidate(atletiOne, atletiGame), {
+  keep: true,
+  reason: 'ok',
+});
+const atletiOneUnmapped = { ...atletiOne, fixtureMapped: undefined, external: undefined, channelHandle: 'one-1004' };
+eq('same headline without fixtureMapped still rejected as excluded', filterCandidate(atletiOneUnmapped, atletiGame), {
+  keep: false,
+  reason: 'excluded',
+});
+
+// Broader fixture-mapped exemption (2026-12-07): competition and
+// date/proximity are identity guards too, so they do not apply when
+// the mapping is explicit — only watchability guards remain.
+const atletiCopa = { ...atletiOne, title: 'אתלטיקו מדריד 5:6 ריאל בטיס | Copa del Rey' };
+eq('fixture-mapped ONE competition-contradicting headline kept', filterCandidate(atletiCopa, atletiGame), {
+  keep: true,
+  reason: 'ok',
+});
+const atletiCopaUnmapped = { ...atletiCopa, fixtureMapped: undefined, external: undefined, channelHandle: 'one-1004' };
+eq('same headline without fixtureMapped rejected as competition', filterCandidate(atletiCopaUnmapped, atletiGame), {
+  keep: false,
+  reason: 'competition',
+});
+const atletiEarly = { ...atletiOne, publishedAt: '2026-12-05T22:30:00.000Z' };
+eq('fixture-mapped ONE pre-game-day publish date kept', filterCandidate(atletiEarly, atletiGame), {
+  keep: true,
+  reason: 'ok',
+});
+const atletiEarlyUnmapped = { ...atletiEarly, fixtureMapped: undefined, external: undefined, channelHandle: 'one-1004' };
+eq('same video without fixtureMapped rejected as date', filterCandidate(atletiEarlyUnmapped, atletiGame), {
+  keep: false,
+  reason: 'date',
+});
+const atletiLate = { ...atletiOne, title: 'אתלטיקו מדריד - ריאל בטיס 5:6 | תקציר המשחק', publishedAt: '2026-12-14T22:30:00.000Z' };
+eq('fixture-mapped ONE far-late publish date kept', filterCandidate(atletiLate, atletiGame), {
+  keep: true,
+  reason: 'ok',
+});
+const atletiLateUnmapped = { ...atletiLate, fixtureMapped: undefined, external: undefined, channelHandle: 'one-1004' };
+eq('same video without fixtureMapped rejected as date', filterCandidate(atletiLateUnmapped, atletiGame), {
+  keep: false,
+  reason: 'date',
+});
+
 // --------------------------------- game-day-or-after filter (2026-11-02) ---
 // A highlight cannot predate the game it recaps: IPFL's Oct 27
 // Haifa–BS 5-2 extended highlight matched the Nov 1 Petah Tikva–BS
