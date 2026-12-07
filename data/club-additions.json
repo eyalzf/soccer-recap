@@ -365,7 +365,17 @@
       ],
       "he": "דן בוש",
       "heAliases": []
+    },
+    {
+      "en": "Reus FC Reddis",
+      "he": "ראוס רדיס",
+      "enAliases": [
+        "Reus FCR",
+        "Reus Reddis",
+        "Reddis"
+      ],
+      "heAliases": []
     }
   ],
-  "updated_at": "2026-12-05T04:13:00.000Z"
+  "updated_at": "2026-12-07T04:02:53.000Z"
 }
