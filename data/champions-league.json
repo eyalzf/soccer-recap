@@ -2,7 +2,7 @@
   "league": "champions-league",
   "league_id": 42,
   "season": "2026/2027",
-  "updated_at": "2026-11-26T03:58:06.000Z",
+  "updated_at": "2026-12-09T03:57:20.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Arsenal": 9825,
@@ -17,6 +17,105 @@
     "Villarreal": 10205
   },
   "games": [
+    {
+      "id": "manual-20261208-aek-athens-galatasaray",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "dateISO": "2026-12-08T20:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 3,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/4nogst1602773624.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/io7jk21767941298.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-roma-sporting-cp",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "dateISO": "2026-12-08T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/jwro2s1760820674.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-aston-villa-paris-saint-germain",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "dateISO": "2026-12-08T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/rwqrrq1473504808.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-barcelona-manchester-city",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "dateISO": "2026-12-08T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-bayern-munchen-slavia-prague",
+      "home": "Bayern München",
+      "away": "Slavia Prague",
+      "dateISO": "2026-12-08T20:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 5,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/01ogkh1716960412.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/l7kl4n1759252139.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-manchester-united-rb-leipzig",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "dateISO": "2026-12-08T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/zjgapo1594244951.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-napoli-club-brugge",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "dateISO": "2026-12-08T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/mz8y0q1771129880.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-viking-feyenoord",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "dateISO": "2026-12-08T17:45:00.000Z",
+      "homeScore": 3,
+      "awayScore": 2,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/9mzq961590148192.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
+    {
+      "id": "manual-20261208-villarreal-sabah-fk",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "dateISO": "2026-12-08T17:45:00.000Z",
+      "homeScore": 4,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10205.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/dug7wr1614888756.png",
+      "stage": "שלב הליגה · מחזור 6"
+    },
     {
       "id": "manual-20261125-atletico-madrid-viking",
       "home": "Atlético Madrid",
