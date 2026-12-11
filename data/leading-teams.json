@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-07T04:02:53.000Z",
+  "updated_at": "2026-12-11T03:57:15.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -83,9 +83,60 @@
     "FC Den Bosch": 9835,
     "St Johnstone": 8467,
     "Schalke 04": 10189,
-    "FC Utrecht": 9908
+    "FC Utrecht": 9908,
+    "Hapoel Beer Sheva": 9754,
+    "Sunderland": 8472,
+    "Sint-Truidense": 9997
   },
   "games": [
+    {
+      "id": "team-20261210-ac-milan-sunderland",
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "dateISO": "2026-12-10T20:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+      "stage": "שלב הליגה · מחזור 6",
+      "competition": "europa-league"
+    },
+    {
+      "id": "team-20261210-sint-truidense-ajax",
+      "home": "Sint-Truidense",
+      "away": "Ajax",
+      "dateISO": "2026-12-10T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9997.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
+      "stage": "שלב הליגה · מחזור 5",
+      "competition": "conference-league"
+    },
+    {
+      "id": "team-20261210-hapoel-beer-sheva-juventus",
+      "home": "Hapoel Beer Sheva",
+      "away": "Juventus",
+      "dateISO": "2026-12-10T17:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 5,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9754.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+      "stage": "שלב הליגה · מחזור 6",
+      "competition": "europa-league"
+    },
+    {
+      "id": "team-20261210-omonia-nicosia-celtic",
+      "home": "Omonia Nicosia",
+      "away": "Celtic",
+      "dateISO": "2026-12-10T17:45:00.000Z",
+      "homeScore": 2,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8044.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
+      "stage": "שלב הליגה · מחזור 6",
+      "competition": "europa-league"
+    },
     {
       "id": "team-20261206-ac-milan-parma",
       "home": "AC Milan",
