@@ -375,7 +375,23 @@
         "Reddis"
       ],
       "heAliases": []
+    },
+    {
+      "en": "Sint-Truidense",
+      "he": "סינט-טרוידן",
+      "enAliases": [
+        "St. Truiden",
+        "St.Truiden",
+        "Sint-Truiden",
+        "Sint-Truidense VV",
+        "St. Truidense",
+        "STVV"
+      ],
+      "heAliases": [
+        "סנט טרוידן",
+        "סינט טרוידן"
+      ]
     }
   ],
-  "updated_at": "2026-12-07T04:02:53.000Z"
+  "updated_at": "2026-12-11T03:57:15.000Z"
 }
