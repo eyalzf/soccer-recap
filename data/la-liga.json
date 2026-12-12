@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-10T03:57:24.000Z",
+  "updated_at": "2026-12-12T03:57:09.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -51,6 +51,17 @@
     "CD Coria": 189807
   },
   "games": [
+    {
+      "id": "manual-20261211-elche-sevilla",
+      "home": "Elche",
+      "away": "Sevilla",
+      "dateISO": "2026-12-11T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10268.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8302.png",
+      "stage": "מחזור 16"
+    },
     {
       "id": "manual-20261209-rayo-vallecano-athletic-club",
       "home": "Rayo Vallecano",
