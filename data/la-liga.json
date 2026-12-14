@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-13T03:59:22.000Z",
+  "updated_at": "2026-12-14T04:01:03.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -51,6 +51,50 @@
     "CD Coria": 189807
   },
   "games": [
+    {
+      "id": "manual-20261213-real-madrid-osasuna",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "dateISO": "2026-12-13T20:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261213-real-sociedad-getafe",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "dateISO": "2026-12-13T17:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261213-deportivo-a-coruna-athletic-club",
+      "home": "Deportivo A Coruña",
+      "away": "Athletic Club",
+      "dateISO": "2026-12-13T15:15:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9783.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8315.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261213-atletico-madrid-valencia",
+      "home": "Atlético Madrid",
+      "away": "Valencia",
+      "dateISO": "2026-12-13T13:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10267.png",
+      "stage": "מחזור 16"
+    },
     {
       "id": "manual-20261212-real-betis-racing-santander",
       "home": "Real Betis",
