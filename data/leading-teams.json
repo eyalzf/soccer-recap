@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-13T03:59:22.000Z",
+  "updated_at": "2026-12-14T04:01:03.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -89,9 +89,73 @@
     "Sint-Truidense": 9997,
     "FC Augsburg": 8406,
     "Paris FC": 6379,
-    "Gil Vicente": 9764
+    "Gil Vicente": 9764,
+    "Lazio": 8543,
+    "Torino": 9804,
+    "TSG Hoffenheim": 8226,
+    "SC Cambuur": 7788
   },
   "games": [
+    {
+      "id": "team-20261213-napoli-ac-milan",
+      "home": "Napoli",
+      "away": "AC Milan",
+      "dateISO": "2026-12-13T19:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
+      "stage": "מחזור 15",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261213-ajax-sc-cambuur",
+      "home": "Ajax",
+      "away": "SC Cambuur",
+      "dateISO": "2026-12-13T19:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7788.png",
+      "stage": "מחזור 16",
+      "competition": "eredivisie"
+    },
+    {
+      "id": "team-20261213-tsg-hoffenheim-bayern-munchen",
+      "home": "TSG Hoffenheim",
+      "away": "Bayern München",
+      "dateISO": "2026-12-13T16:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8226.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
+      "stage": "מחזור 13",
+      "competition": "bundesliga"
+    },
+    {
+      "id": "team-20261213-inter-torino",
+      "home": "Inter",
+      "away": "Torino",
+      "dateISO": "2026-12-13T14:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9804.png",
+      "stage": "מחזור 15",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261213-lazio-roma",
+      "home": "Lazio",
+      "away": "Roma",
+      "dateISO": "2026-12-13T11:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8543.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
+      "stage": "מחזור 15",
+      "competition": "serie-a"
+    },
     {
       "id": "team-20261212-gil-vicente-sporting-cp",
       "home": "Gil Vicente",
