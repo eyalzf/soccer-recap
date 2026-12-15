@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-14T04:01:03.000Z",
+  "updated_at": "2026-12-15T03:58:36.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -96,6 +96,18 @@
     "SC Cambuur": 7788
   },
   "games": [
+    {
+      "id": "team-20261214-juventus-monza",
+      "home": "Juventus",
+      "away": "Monza",
+      "dateISO": "2026-12-14T19:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/6504.png",
+      "stage": "מחזור 15",
+      "competition": "serie-a"
+    },
     {
       "id": "team-20261213-napoli-ac-milan",
       "home": "Napoli",
