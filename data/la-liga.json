@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-14T04:01:03.000Z",
+  "updated_at": "2026-12-15T03:58:36.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -51,6 +51,17 @@
     "CD Coria": 189807
   },
   "games": [
+    {
+      "id": "manual-20261214-espanyol-celta-vigo",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "dateISO": "2026-12-14T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8558.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9910.png",
+      "stage": "מחזור 16"
+    },
     {
       "id": "manual-20261213-real-madrid-osasuna",
       "home": "Real Madrid",
