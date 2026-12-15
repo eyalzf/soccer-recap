@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-12-14T04:01:03.000Z",
+  "updated_at": "2026-12-15T03:58:36.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -31,6 +31,17 @@
     "Fleetwood Town": 45723
   },
   "games": [
+    {
+      "id": "manual-20261214-hull-city-tottenham-hotspur",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "dateISO": "2026-12-14T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
+      "stage": "מחזור 15"
+    },
     {
       "id": "manual-20261213-crystal-palace-manchester-united",
       "home": "Crystal Palace",
