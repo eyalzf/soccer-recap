@@ -391,7 +391,42 @@
         "סנט טרוידן",
         "סינט טרוידן"
       ]
+    },
+    {
+      "en": "Bradford City",
+      "he": "ברדפורד סיטי",
+      "enAliases": [
+        "Bradford",
+        "Bradford City AFC",
+        "The Bantams"
+      ],
+      "heAliases": [
+        "ברדפורד"
+      ]
+    },
+    {
+      "en": "Zamora CF",
+      "he": "סמורה",
+      "enAliases": [
+        "Zamora",
+        "Zamora Club de Fútbol"
+      ],
+      "heAliases": [
+        "זמורה"
+      ]
+    },
+    {
+      "en": "Real Zaragoza",
+      "he": "ריאל סראגוסה",
+      "enAliases": [
+        "Zaragoza",
+        "Real Zaragoza CF"
+      ],
+      "heAliases": [
+        "סראגוסה",
+        "ריאל סרגוסה"
+      ]
     }
   ],
-  "updated_at": "2026-12-11T03:57:15.000Z"
+  "updated_at": "2026-12-16T04:06:06.000Z"
 }
