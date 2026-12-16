@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-15T03:58:36.000Z",
+  "updated_at": "2026-12-16T04:06:06.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -48,9 +48,71 @@
     "CD Atlético Paso": 1394299,
     "Real Jaén CF": 7799,
     "SD Amorebieta": 189624,
-    "CD Coria": 189807
+    "CD Coria": 189807,
+    "Zamora CF": 4031,
+    "Real Zaragoza": 8394
   },
   "games": [
+    {
+      "id": "cup-20261215-real-zaragoza-barcelona",
+      "home": "Real Zaragoza",
+      "away": "Barcelona",
+      "dateISO": "2026-12-15T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8394.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261215-fc-cartagena-sevilla",
+      "home": "FC Cartagena",
+      "away": "Sevilla",
+      "dateISO": "2026-12-15T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8554.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8302.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261215-antequera-cf-villarreal",
+      "home": "Antequera CF",
+      "away": "Villarreal",
+      "dateISO": "2026-12-15T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/161849.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10205.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261215-zamora-cf-real-betis",
+      "home": "Zamora CF",
+      "away": "Real Betis",
+      "dateISO": "2026-12-15T18:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/4031.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8603.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261215-ce-europa-malaga",
+      "home": "CE Europa",
+      "away": "Málaga",
+      "dateISO": "2026-12-15T18:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/189639.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9864.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
     {
       "id": "manual-20261214-espanyol-celta-vigo",
       "home": "Espanyol",
