@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-12-15T03:58:36.000Z",
+  "updated_at": "2026-12-16T04:06:06.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -28,9 +28,22 @@
     "Millwall": 10004,
     "Lincoln City": 8430,
     "Norwich City": 9850,
-    "Fleetwood Town": 45723
+    "Fleetwood Town": 45723,
+    "Bradford City": 8484
   },
   "games": [
+    {
+      "id": "cup-20261215-manchester-city-bradford-city",
+      "home": "Manchester City",
+      "away": "Bradford City",
+      "dateISO": "2026-12-15T20:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8484.png",
+      "stage": "רבע גמר",
+      "cup": "efl-cup"
+    },
     {
       "id": "manual-20261214-hull-city-tottenham-hotspur",
       "home": "Hull City",
