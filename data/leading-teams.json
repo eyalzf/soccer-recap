@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-15T03:58:36.000Z",
+  "updated_at": "2026-12-17T04:02:21.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -93,9 +93,22 @@
     "Lazio": 8543,
     "Torino": 9804,
     "TSG Hoffenheim": 8226,
-    "SC Cambuur": 7788
+    "SC Cambuur": 7788,
+    "Atlético CP": 4665
   },
   "games": [
+    {
+      "id": "team-20261216-sporting-cp-atletico-cp",
+      "home": "Sporting CP",
+      "away": "Atlético CP",
+      "dateISO": "2026-12-16T20:45:00.000Z",
+      "homeScore": 7,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/4665.png",
+      "stage": "סיבוב חמישי",
+      "competition": "taca-de-portugal"
+    },
     {
       "id": "team-20261214-juventus-monza",
       "home": "Juventus",
