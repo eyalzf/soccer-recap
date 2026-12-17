@@ -426,7 +426,35 @@
         "סראגוסה",
         "ריאל סרגוסה"
       ]
+    },
+    {
+      "en": "Rayo Majadahonda",
+      "he": "ראיו מחדאונדה",
+      "enAliases": [
+        "CF Rayo Majadahonda"
+      ],
+      "heAliases": []
+    },
+    {
+      "en": "UE Sant Andreu",
+      "he": "סנט אנדרו",
+      "enAliases": [
+        "Sant Andreu",
+        "Unió Esportiva Sant Andreu"
+      ],
+      "heAliases": []
+    },
+    {
+      "en": "Atlético CP",
+      "he": "אתלטיקו CP",
+      "enAliases": [
+        "Atlético Clube de Portugal",
+        "Atletico CP",
+        "Atletico Clube de Portugal",
+        "Atlético"
+      ],
+      "heAliases": []
     }
   ],
-  "updated_at": "2026-12-16T04:06:06.000Z"
+  "updated_at": "2026-12-17T04:02:21.000Z"
 }
