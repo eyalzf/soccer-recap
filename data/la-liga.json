@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-16T04:06:06.000Z",
+  "updated_at": "2026-12-17T04:02:21.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -50,9 +50,71 @@
     "SD Amorebieta": 189624,
     "CD Coria": 189807,
     "Zamora CF": 4031,
-    "Real Zaragoza": 8394
+    "Real Zaragoza": 8394,
+    "Rayo Majadahonda": 189674,
+    "UE Sant Andreu": 8229
   },
   "games": [
+    {
+      "id": "cup-20261216-arosa-sc-atletico-madrid",
+      "home": "Arosa SC",
+      "away": "Atlético Madrid",
+      "dateISO": "2026-12-16T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 5,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/474525.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261216-rayo-majadahonda-osasuna",
+      "home": "Rayo Majadahonda",
+      "away": "Osasuna",
+      "dateISO": "2026-12-16T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/189674.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261216-ue-sant-andreu-valencia",
+      "home": "UE Sant Andreu",
+      "away": "Valencia",
+      "dateISO": "2026-12-16T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8229.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10267.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261216-girona-deportivo-alaves",
+      "home": "Girona",
+      "away": "Deportivo Alavés",
+      "dateISO": "2026-12-16T18:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3,
+      "homeBadge": null,
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261216-reus-fc-reddis-real-sociedad",
+      "home": "Reus FC Reddis",
+      "away": "Real Sociedad",
+      "dateISO": "2026-12-16T18:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/ieqtyv1734390600.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
     {
       "id": "cup-20261215-real-zaragoza-barcelona",
       "home": "Real Zaragoza",
