@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-17T04:02:21.000Z",
+  "updated_at": "2026-12-18T03:58:09.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -52,9 +52,35 @@
     "Zamora CF": 4031,
     "Real Zaragoza": 8394,
     "Rayo Majadahonda": 189674,
-    "UE Sant Andreu": 8229
+    "UE Sant Andreu": 8229,
+    "Granada CF": 7878,
+    "CD Mirandés": 4032
   },
   "games": [
+    {
+      "id": "cup-20261217-real-avila-cf-real-madrid",
+      "home": "Real Ávila CF",
+      "away": "Real Madrid",
+      "dateISO": "2026-12-17T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/189689.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261217-granada-cf-athletic-club",
+      "home": "Granada CF",
+      "away": "Athletic Club",
+      "dateISO": "2026-12-17T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 6,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7878.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8315.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
     {
       "id": "cup-20261216-arosa-sc-atletico-madrid",
       "home": "Arosa SC",
@@ -88,6 +114,18 @@
       "awayScore": 2,
       "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8229.png",
       "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10267.png",
+      "stage": "סיבוב שלישי",
+      "cup": "copa-del-rey"
+    },
+    {
+      "id": "cup-20261216-cd-mirandes-deportivo-a-coruna",
+      "home": "CD Mirandés",
+      "away": "Deportivo A Coruña",
+      "dateISO": "2026-12-16T20:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/4032.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9783.png",
       "stage": "סיבוב שלישי",
       "cup": "copa-del-rey"
     },
