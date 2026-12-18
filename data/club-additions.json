@@ -454,7 +454,25 @@
         "Atlético"
       ],
       "heAliases": []
+    },
+    {
+      "en": "Granada CF",
+      "enAliases": [
+        "Granada"
+      ],
+      "he": "גרנאדה",
+      "heAliases": []
+    },
+    {
+      "en": "CD Mirandés",
+      "enAliases": [
+        "Mirandés",
+        "CD Mirandes",
+        "Mirandes"
+      ],
+      "he": "מיראנדס",
+      "heAliases": []
     }
   ],
-  "updated_at": "2026-12-17T04:02:21.000Z"
+  "updated_at": "2026-12-18T03:58:09.000Z"
 }
