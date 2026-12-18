@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-12-17T04:02:21.000Z",
+  "updated_at": "2026-12-18T03:58:09.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -32,6 +32,18 @@
     "Bradford City": 8484
   },
   "games": [
+    {
+      "id": "cup-20261217-fleetwood-town-everton",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "dateISO": "2026-12-17T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 4,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/45723.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+      "stage": "רבע גמר",
+      "cup": "efl-cup"
+    },
     {
       "id": "cup-20261216-liverpool-afc-bournemouth",
       "home": "Liverpool",
