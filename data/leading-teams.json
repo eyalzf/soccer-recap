@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-18T03:58:09.000Z",
+  "updated_at": "2026-12-19T03:58:40.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -98,6 +98,30 @@
     "Getafe": 8305
   },
   "games": [
+    {
+      "id": "team-20261218-lecce-inter",
+      "home": "Lecce",
+      "away": "Inter",
+      "dateISO": "2026-12-18T19:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 5,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9888.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
+      "stage": "מחזור 16",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261218-bayern-munchen-werder-bremen",
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "dateISO": "2026-12-18T19:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8697.png",
+      "stage": "מחזור 14",
+      "competition": "bundesliga"
+    },
     {
       "id": "team-20261217-ajax-getafe",
       "home": "Ajax",
