@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-15T03:58:36.000Z",
+  "updated_at": "2026-12-19T03:58:40.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -17,6 +17,17 @@
     "Hapoel Beer Sheva": 9754
   },
   "games": [
+    {
+      "id": "manual-20261218-hapoel-jerusalem-fc-hapoel-petah-tikva",
+      "home": "Hapoel Jerusalem FC",
+      "away": "Hapoel Petah Tikva",
+      "dateISO": "2026-12-18T12:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9755.png",
+      "stage": "מחזור 15"
+    },
     {
       "id": "manual-20261214-beitar-jerusalem-hapoel-tel-aviv",
       "home": "Beitar Jerusalem",
