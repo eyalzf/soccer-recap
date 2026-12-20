@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-19T03:58:40.000Z",
+  "updated_at": "2026-12-20T04:00:45.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -95,9 +95,58 @@
     "TSG Hoffenheim": 8226,
     "SC Cambuur": 7788,
     "Atlético CP": 4665,
-    "Getafe": 8305
+    "Getafe": 8305,
+    "RB Leipzig": 178475
   },
   "games": [
+    {
+      "id": "team-20261219-saint-pierre-milizac-paris-saint-germain",
+      "home": "Saint-Pierre Milizac",
+      "away": "Paris Saint-Germain",
+      "dateISO": "2026-12-19T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 6,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/47gn851731378950.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
+      "stage": "סיבוב 64",
+      "competition": "coupe-de-france"
+    },
+    {
+      "id": "team-20261219-roma-juventus",
+      "home": "Roma",
+      "away": "Juventus",
+      "dateISO": "2026-12-19T19:45:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+      "stage": "מחזור 16",
+      "competition": "serie-a"
+    },
+    {
+      "id": "team-20261219-rb-leipzig-borussia-dortmund",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "dateISO": "2026-12-19T17:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/178475.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
+      "stage": "מחזור 14",
+      "competition": "bundesliga"
+    },
+    {
+      "id": "team-20261219-ac-milan-como",
+      "home": "AC Milan",
+      "away": "Como",
+      "dateISO": "2026-12-19T17:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
+      "stage": "מחזור 16",
+      "competition": "serie-a"
+    },
     {
       "id": "team-20261218-lecce-inter",
       "home": "Lecce",
@@ -1393,18 +1442,6 @@
       "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
       "stage": "מחזור 6",
       "competition": "serie-a"
-    },
-    {
-      "id": "team-20260917-inter-miami-cf-cruz-azul",
-      "home": "Inter Miami CF",
-      "away": "Cruz Azul",
-      "dateISO": "2026-09-17T00:00:00.000Z",
-      "homeScore": 2,
-      "awayScore": 0,
-      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/960720.png",
-      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/6578.png",
-      "stage": "גמר",
-      "competition": "campeones-cup"
     }
   ]
 }
