@@ -472,7 +472,19 @@
       ],
       "he": "מיראנדס",
       "heAliases": []
+    },
+    {
+      "en": "Saint-Pierre Milizac",
+      "enAliases": [
+        "Saint Pierre Milizac",
+        "La St Pierre de Milizac",
+        "Milizac"
+      ],
+      "he": "סן-פייר מיליזאק",
+      "heAliases": [
+        "מיליזאק"
+      ]
     }
   ],
-  "updated_at": "2026-12-18T03:58:09.000Z"
+  "updated_at": "2026-12-20T04:00:45.000Z"
 }
