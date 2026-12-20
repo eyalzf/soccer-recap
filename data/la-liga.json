@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-18T03:58:09.000Z",
+  "updated_at": "2026-12-20T04:00:45.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -57,6 +57,50 @@
     "CD Mirandés": 4032
   },
   "games": [
+    {
+      "id": "manual-20261219-barcelona-real-sociedad",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "dateISO": "2026-12-19T20:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
+      "stage": "מחזור 17"
+    },
+    {
+      "id": "manual-20261219-osasuna-villarreal",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "dateISO": "2026-12-19T17:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10205.png",
+      "stage": "מחזור 17"
+    },
+    {
+      "id": "manual-20261219-valencia-espanyol",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "dateISO": "2026-12-19T15:15:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10267.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8558.png",
+      "stage": "מחזור 17"
+    },
+    {
+      "id": "manual-20261219-sevilla-racing-santander",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "dateISO": "2026-12-19T13:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8302.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8696.png",
+      "stage": "מחזור 17"
+    },
     {
       "id": "cup-20261217-real-avila-cf-real-madrid",
       "home": "Real Ávila CF",
