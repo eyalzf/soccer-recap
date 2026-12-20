@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-19T03:58:40.000Z",
+  "updated_at": "2026-12-20T04:00:45.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -17,6 +17,50 @@
     "Hapoel Beer Sheva": 9754
   },
   "games": [
+    {
+      "id": "manual-20261219-maccabi-netanya-beitar-jerusalem",
+      "home": "Maccabi Netanya",
+      "away": "Beitar Jerusalem",
+      "dateISO": "2026-12-19T17:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/1832.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
+      "stage": "מחזור 15"
+    },
+    {
+      "id": "manual-20261219-maccabi-petah-tikva-bnei-sakhnin",
+      "home": "Maccabi Petah Tikva",
+      "away": "Bnei Sakhnin",
+      "dateISO": "2026-12-19T16:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8718.png",
+      "stage": "מחזור 15"
+    },
+    {
+      "id": "manual-20261219-ironi-tiberias-hapoel-ironi-kiryat-shmona",
+      "home": "Ironi Tiberias",
+      "away": "Hapoel Ironi Kiryat Shmona",
+      "dateISO": "2026-12-19T16:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/2095.png",
+      "stage": "מחזור 15"
+    },
+    {
+      "id": "manual-20261219-hapoel-tel-aviv-hapoel-haifa",
+      "home": "Hapoel Tel Aviv",
+      "away": "Hapoel Haifa",
+      "dateISO": "2026-12-19T13:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10181.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8301.png",
+      "stage": "מחזור 15"
+    },
     {
       "id": "manual-20261218-hapoel-jerusalem-fc-hapoel-petah-tikva",
       "home": "Hapoel Jerusalem FC",
