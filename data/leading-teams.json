@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-20T04:00:45.000Z",
+  "updated_at": "2026-12-21T04:00:01.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -96,9 +96,35 @@
     "SC Cambuur": 7788,
     "Atlético CP": 4665,
     "Getafe": 8305,
-    "RB Leipzig": 178475
+    "RB Leipzig": 178475,
+    "Aberdeen": 8485,
+    "Go Ahead Eagles": 6433
   },
   "games": [
+    {
+      "id": "team-20261220-go-ahead-eagles-ajax",
+      "home": "Go Ahead Eagles",
+      "away": "Ajax",
+      "dateISO": "2026-12-20T15:45:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/6433.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
+      "stage": "מחזור 17",
+      "competition": "eredivisie"
+    },
+    {
+      "id": "team-20261220-aberdeen-celtic",
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "dateISO": "2026-12-20T12:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8485.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
+      "stage": "מחזור 19",
+      "competition": "scottish-premiership"
+    },
     {
       "id": "team-20261219-saint-pierre-milizac-paris-saint-germain",
       "home": "Saint-Pierre Milizac",
