@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-20T04:00:45.000Z",
+  "updated_at": "2026-12-21T04:00:01.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -57,6 +57,61 @@
     "CD Mirandés": 4032
   },
   "games": [
+    {
+      "id": "manual-20261220-deportivo-a-coruna-real-madrid",
+      "home": "Deportivo A Coruña",
+      "away": "Real Madrid",
+      "dateISO": "2026-12-20T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9783.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+      "stage": "מחזור 17"
+    },
+    {
+      "id": "manual-20261220-deportivo-alaves-elche",
+      "home": "Deportivo Alavés",
+      "away": "Elche",
+      "dateISO": "2026-12-20T17:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10268.png",
+      "stage": "מחזור 17"
+    },
+    {
+      "id": "manual-20261220-getafe-levante",
+      "home": "Getafe",
+      "away": "Levante",
+      "dateISO": "2026-12-20T17:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8581.png",
+      "stage": "מחזור 17"
+    },
+    {
+      "id": "manual-20261220-celta-vigo-atletico-madrid",
+      "home": "Celta Vigo",
+      "away": "Atlético Madrid",
+      "dateISO": "2026-12-20T15:15:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9910.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+      "stage": "מחזור 17"
+    },
+    {
+      "id": "manual-20261220-rayo-vallecano-malaga",
+      "home": "Rayo Vallecano",
+      "away": "Málaga",
+      "dateISO": "2026-12-20T13:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8370.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9864.png",
+      "stage": "מחזור 17"
+    },
     {
       "id": "manual-20261219-barcelona-real-sociedad",
       "home": "Barcelona",
