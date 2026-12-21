@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-12-20T04:00:45.000Z",
+  "updated_at": "2026-12-21T04:00:01.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -32,6 +32,50 @@
     "Bradford City": 8484
   },
   "games": [
+    {
+      "id": "manual-20261220-arsenal-manchester-united",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "dateISO": "2026-12-20T16:30:00.000Z",
+      "homeScore": 3,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261220-brighton-hove-albion-ipswich-town",
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "dateISO": "2026-12-20T14:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261220-nottingham-forest-everton",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "dateISO": "2026-12-20T14:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10203.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261220-sunderland-crystal-palace",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "dateISO": "2026-12-20T14:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
+      "stage": "מחזור 16"
+    },
     {
       "id": "manual-20261219-liverpool-tottenham-hotspur",
       "home": "Liverpool",
