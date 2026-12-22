@@ -2,7 +2,7 @@
   "league": "la-liga",
   "league_id": 87,
   "season": "2026/2027",
-  "updated_at": "2026-12-21T04:00:01.000Z",
+  "updated_at": "2026-12-22T03:58:28.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Villarreal": 10205,
@@ -57,6 +57,17 @@
     "CD Mirandés": 4032
   },
   "games": [
+    {
+      "id": "manual-20261221-athletic-club-real-betis",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "dateISO": "2026-12-21T20:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8315.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8603.png",
+      "stage": "מחזור 17"
+    },
     {
       "id": "manual-20261220-deportivo-a-coruna-real-madrid",
       "home": "Deportivo A Coruña",
