@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-12-21T04:00:01.000Z",
+  "updated_at": "2026-12-22T03:58:28.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -32,6 +32,17 @@
     "Bradford City": 8484
   },
   "games": [
+    {
+      "id": "manual-20261221-chelsea-aston-villa",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "dateISO": "2026-12-21T20:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8455.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+      "stage": "מחזור 16"
+    },
     {
       "id": "manual-20261220-arsenal-manchester-united",
       "home": "Arsenal",
