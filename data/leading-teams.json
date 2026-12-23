@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-21T04:00:01.000Z",
+  "updated_at": "2026-12-23T03:58:41.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -98,9 +98,22 @@
     "Getafe": 8305,
     "RB Leipzig": 178475,
     "Aberdeen": 8485,
-    "Go Ahead Eagles": 6433
+    "Go Ahead Eagles": 6433,
+    "Estoril Praia": 7842
   },
   "games": [
+    {
+      "id": "team-20261222-sporting-cp-estoril-praia",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
+      "dateISO": "2026-12-22T20:45:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7842.png",
+      "stage": "מחזור 15",
+      "competition": "primeira-liga"
+    },
     {
       "id": "team-20261220-go-ahead-eagles-ajax",
       "home": "Go Ahead Eagles",
