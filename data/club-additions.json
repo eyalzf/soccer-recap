@@ -484,7 +484,21 @@
       "heAliases": [
         "מיליזאק"
       ]
+    },
+    {
+      "en": "Maccabi Kiryat Malachi",
+      "he": "מכבי קריית מלאכי",
+      "enAliases": [
+        "Maccabi Ironi Kiryat Malachi",
+        "Maccabi Ironi Kiryat Malakhi",
+        "Maccabi Kiryat Malakhi",
+        "M. Ironi Kiryat Malachi"
+      ],
+      "heAliases": [
+        "מכבי קרית מלאכי",
+        "קריית מלאכי"
+      ]
     }
   ],
-  "updated_at": "2026-12-20T04:00:45.000Z"
+  "updated_at": "2026-12-25T03:59:21.000Z"
 }
