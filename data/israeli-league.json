@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-25T03:59:21.000Z",
+  "updated_at": "2026-12-26T03:59:15.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -14,9 +14,86 @@
     "Maccabi Tel Aviv": 7855,
     "Hapoel Tel Aviv": 10181,
     "Hapoel Petah Tikva": 9755,
-    "Hapoel Beer Sheva": 9754
+    "Hapoel Beer Sheva": 9754,
+    "Hapoel Rishon LeZion": 1831,
+    "Kiryat Yam": 1691614,
+    "Ironi Modiin": 1691612,
+    "SC Kafr Qasim": 752833,
+    "Hapoel Kfar Saba": 6280
   },
   "games": [
+    {
+      "id": "cup-20261225-hapoel-jerusalem-fc-hapoel-haifa",
+      "home": "Hapoel Jerusalem FC",
+      "away": "Hapoel Haifa",
+      "dateISO": "2026-12-25T12:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8301.png",
+      "stage": "סיבוב ח׳",
+      "cup": "state-cup"
+    },
+    {
+      "id": "cup-20261225-maccabi-netanya-hapoel-kfar-saba",
+      "home": "Maccabi Netanya",
+      "away": "Hapoel Kfar Saba",
+      "dateISO": "2026-12-25T12:00:00.000Z",
+      "homeScore": 3,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/1832.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/6280.png",
+      "stage": "סיבוב ח׳",
+      "cup": "state-cup"
+    },
+    {
+      "id": "cup-20261225-sc-kafr-qasim-maccabi-petah-tikva",
+      "home": "SC Kafr Qasim",
+      "away": "Maccabi Petah Tikva",
+      "dateISO": "2026-12-25T12:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 3,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/752833.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
+      "stage": "סיבוב ח׳",
+      "cup": "state-cup"
+    },
+    {
+      "id": "cup-20261225-kiryat-yam-hapoel-ironi-kiryat-shmona",
+      "home": "Kiryat Yam",
+      "away": "Hapoel Ironi Kiryat Shmona",
+      "dateISO": "2026-12-25T12:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/1691614.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/2095.png",
+      "stage": "סיבוב ח׳",
+      "cup": "state-cup"
+    },
+    {
+      "id": "cup-20261225-ironi-modiin-hapoel-ramat-gan",
+      "home": "Ironi Modiin",
+      "away": "Hapoel Ramat Gan",
+      "dateISO": "2026-12-25T12:00:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/1691612.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/89753.png",
+      "stage": "סיבוב ח׳",
+      "cup": "state-cup"
+    },
+    {
+      "id": "cup-20261225-hapoel-rishon-lezion-hapoel-petah-tikva",
+      "home": "Hapoel Rishon LeZion",
+      "away": "Hapoel Petah Tikva",
+      "dateISO": "2026-12-25T12:00:00.000Z",
+      "homeScore": 5,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/1831.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9755.png",
+      "stage": "סיבוב ח׳",
+      "cup": "state-cup"
+    },
     {
       "id": "cup-20261224-maccabi-kiryat-malachi-ironi-tiberias",
       "home": "Maccabi Kiryat Malachi",
