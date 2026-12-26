@@ -498,7 +498,70 @@
         "מכבי קרית מלאכי",
         "קריית מלאכי"
       ]
+    },
+    {
+      "en": "Hapoel Rishon LeZion",
+      "he": "הפועל ראשון לציון",
+      "enAliases": [
+        "Hapoel Rishon Lezion",
+        "Hapoel Ironi Rishon LeZion",
+        "Hapoel Rishon leZion"
+      ],
+      "heAliases": [
+        "ראשון לציון",
+        "הפועל ראשל\"צ"
+      ]
+    },
+    {
+      "en": "Kiryat Yam",
+      "he": "מ.ס. קריית ים",
+      "enAliases": [
+        "MS Kiryat Yam",
+        "Kiryat Yam SC",
+        "SC Kiryat Yam",
+        "F.C. Kiryat Yam"
+      ],
+      "heAliases": [
+        "קריית ים",
+        "קרית ים",
+        "מ.ס קרית ים"
+      ]
+    },
+    {
+      "en": "Ironi Modiin",
+      "he": "עירוני מודיעין",
+      "enAliases": [
+        "Ironi Modi'in",
+        "Ironi Modi’in"
+      ],
+      "heAliases": [
+        "מודיעין"
+      ]
+    },
+    {
+      "en": "SC Kafr Qasim",
+      "he": "מ.ס. כפר קאסם",
+      "enAliases": [
+        "MS Kafr Qasim",
+        "Kafr Qasim",
+        "FC Kafr Qasim",
+        "Kfar Qasem"
+      ],
+      "heAliases": [
+        "כפר קאסם",
+        "מ.ס כפר קאסם"
+      ]
+    },
+    {
+      "en": "Hapoel Kfar Saba",
+      "he": "הפועל כפר סבא",
+      "enAliases": [
+        "Hapoel Kfar Saba FC"
+      ],
+      "heAliases": [
+        "כפר סבא"
+      ]
     }
   ],
-  "updated_at": "2026-12-25T03:59:21.000Z"
+  "updated_at": "2026-12-26T03:59:15.000Z"
 }
