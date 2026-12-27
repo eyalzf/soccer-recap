@@ -561,7 +561,18 @@
       "heAliases": [
         "כפר סבא"
       ]
+    },
+    {
+      "en": "Hapoel Raanana",
+      "he": "הפועל רעננה",
+      "enAliases": [
+        "Hapoel Ra'anana",
+        "Hapoel Raanana FC"
+      ],
+      "heAliases": [
+        "רעננה"
+      ]
     }
   ],
-  "updated_at": "2026-12-26T03:59:15.000Z"
+  "updated_at": "2026-12-27T03:59:48.000Z"
 }
