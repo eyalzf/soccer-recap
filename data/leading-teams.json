@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-23T03:58:41.000Z",
+  "updated_at": "2026-12-27T03:59:48.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -99,9 +99,22 @@
     "RB Leipzig": 178475,
     "Aberdeen": 8485,
     "Go Ahead Eagles": 6433,
-    "Estoril Praia": 7842
+    "Estoril Praia": 7842,
+    "Motherwell": 9927
   },
   "games": [
+    {
+      "id": "team-20261226-celtic-motherwell",
+      "home": "Celtic",
+      "away": "Motherwell",
+      "dateISO": "2026-12-26T15:00:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9927.png",
+      "stage": "מחזור 20",
+      "competition": "scottish-premiership"
+    },
     {
       "id": "team-20261222-sporting-cp-estoril-praia",
       "home": "Sporting CP",
