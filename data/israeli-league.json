@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-27T03:59:48.000Z",
+  "updated_at": "2026-12-28T03:58:10.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -24,6 +24,18 @@
     "F.C. Ashdod": 6203
   },
   "games": [
+    {
+      "id": "cup-20261227-hapoel-tel-aviv-maccabi-tel-aviv",
+      "home": "Hapoel Tel Aviv",
+      "away": "Maccabi Tel Aviv",
+      "dateISO": "2026-12-27T18:00:00.000Z",
+      "homeScore": 4,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10181.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/7855.png",
+      "stage": "סיבוב ח׳",
+      "cup": "state-cup"
+    },
     {
       "id": "cup-20261226-beitar-jerusalem-fc-ashdod",
       "home": "Beitar Jerusalem",
