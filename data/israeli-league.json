@@ -2,7 +2,7 @@
   "league": "israeli-league",
   "league_id": 127,
   "season": "2026/2027",
-  "updated_at": "2026-12-28T03:58:10.000Z",
+  "updated_at": "2026-12-30T03:58:27.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Hapoel Haifa": 8301,
@@ -24,6 +24,50 @@
     "F.C. Ashdod": 6203
   },
   "games": [
+    {
+      "id": "manual-20261229-beitar-jerusalem-bnei-sakhnin",
+      "home": "Beitar Jerusalem",
+      "away": "Bnei Sakhnin",
+      "dateISO": "2026-12-29T18:00:00.000Z",
+      "homeScore": 2,
+      "awayScore": 0,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/lsg64h1781239463.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8718.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261229-hapoel-petah-tikva-maccabi-haifa",
+      "home": "Hapoel Petah Tikva",
+      "away": "Maccabi Haifa",
+      "dateISO": "2026-12-29T17:45:00.000Z",
+      "homeScore": 2,
+      "awayScore": 5,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9755.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10185.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261229-ironi-tiberias-maccabi-petah-tikva",
+      "home": "Ironi Tiberias",
+      "away": "Maccabi Petah Tikva",
+      "dateISO": "2026-12-29T17:30:00.000Z",
+      "homeScore": 2,
+      "awayScore": 1,
+      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/78q5ez1656067666.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/3bvby91720417514.png",
+      "stage": "מחזור 16"
+    },
+    {
+      "id": "manual-20261229-hapoel-ironi-kiryat-shmona-hapoel-jerusalem-fc",
+      "home": "Hapoel Ironi Kiryat Shmona",
+      "away": "Hapoel Jerusalem FC",
+      "dateISO": "2026-12-29T17:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/2095.png",
+      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/cvh4ec1639431062.png",
+      "stage": "מחזור 16"
+    },
     {
       "id": "cup-20261227-hapoel-tel-aviv-maccabi-tel-aviv",
       "home": "Hapoel Tel Aviv",
