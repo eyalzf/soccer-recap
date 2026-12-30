@@ -2,7 +2,7 @@
   "league": "premier-league",
   "league_id": 47,
   "season": "2026/2027",
-  "updated_at": "2026-12-28T03:58:10.000Z",
+  "updated_at": "2026-12-30T03:58:27.000Z",
   "checked_through": "2026-09-19",
   "team_ids": {
     "Leeds United": 8463,
@@ -32,6 +32,39 @@
     "Bradford City": 8484
   },
   "games": [
+    {
+      "id": "manual-20261229-everton-manchester-city",
+      "home": "Everton",
+      "away": "Manchester City",
+      "dateISO": "2026-12-29T20:15:00.000Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+      "stage": "מחזור 18"
+    },
+    {
+      "id": "manual-20261229-hull-city-leeds-united",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "dateISO": "2026-12-29T19:30:00.000Z",
+      "homeScore": 0,
+      "awayScore": 5,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
+      "stage": "מחזור 18"
+    },
+    {
+      "id": "manual-20261229-tottenham-hotspur-brighton-hove-albion",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "dateISO": "2026-12-29T19:30:00.000Z",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+      "stage": "מחזור 18"
+    },
     {
       "id": "manual-20261227-crystal-palace-arsenal",
       "home": "Crystal Palace",
