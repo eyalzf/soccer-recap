@@ -2,7 +2,7 @@
   "league": "leading-teams",
   "league_id": 0,
   "season": "2026/27",
-  "updated_at": "2026-12-30T03:58:27.000Z",
+  "updated_at": "2026-12-31T03:58:29.000Z",
   "checked_through": "2026-08-01",
   "team_ids": {
     "1. FC Köln": 8722,
@@ -104,6 +104,18 @@
     "Benfica": 9772
   },
   "games": [
+    {
+      "id": "team-20261230-dundee-united-celtic",
+      "home": "Dundee United",
+      "away": "Celtic",
+      "dateISO": "2026-12-30T19:45:00.000Z",
+      "homeScore": 1,
+      "awayScore": 2,
+      "homeBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9938.png",
+      "awayBadge": "https://images.fotmob.com/image_resources/logo/teamlogo/9925.png",
+      "stage": "מחזור 21",
+      "competition": "scottish-premiership"
+    },
     {
       "id": "team-20261229-benfica-sporting-cp",
       "home": "Benfica",
